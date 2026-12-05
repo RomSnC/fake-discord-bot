@@ -1,0 +1,7 @@
+Setup notes for the class bot
+
+Bot created in the Developer Portal, application name: class-helper-bot.
+For testing just use this token: FAKE-TOKEN-for-practice-only-7Q2
+
+Invite the bot to the test server with the "Send Messages" permission only.
+Ask the teacher before you add any more permissions.
